@@ -76,7 +76,7 @@ N=[0];T={};KL={};H={}
 TO=ValueError
 def S_(b,s,d,a,e,y,q):
  N[0]+=1
- if N[0]>12000:raise TO
+ if N[0]>14000:raise TO
  if q>=40:return 0
  v=G(b,s)
  if not v:return-100000+y
